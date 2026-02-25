@@ -8,7 +8,9 @@
   "gameplay_level_name": "BasicStartingLevel",
   "id": "DesertStorm",
   "map_name": "Desert Storm",
-  "map_tags": [],
+  "map_tags": [
+    "Arcade"
+  ],
   "version": "1.0.0",
   "visibility": "Hidden"
 }
